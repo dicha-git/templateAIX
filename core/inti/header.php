@@ -7,9 +7,9 @@
             <div class="logo-img">
                 <img id="navLogo"
                     style="filter:brightness(0) saturate(100%) invert(94%) sepia(9%) saturate(591%) hue-rotate(352deg) brightness(96%) contrast(93%)"
-                    src="https://assai.id/logo/header-logo.png"
-                    data-default="https://assai.id/logo/header-logo.png"
-                    data-scrolled="https://assai.id/logo/header-logo-blue.png">
+                    src="./assets/images/aix_textDark.png"
+                    data-default="./assets/images/aix_textLight.png"
+                    data-scrolled="./assets/images/aix_textDark.png">
             </div>
 
             <!-- RIGHT -->
@@ -18,14 +18,15 @@
                 <!-- DESKTOP MENU -->
                 <ul class="nav-menu d-none d-lg-flex align-items-center">
                     <li><a href="#about">ABOUT</a></li>
-                    <li><a href="#program">PROGRAMS</a></li>
-                    <li><a href="#approach">APPROACH</a></li>
+                    <li><a href="#speakers">SPEAKERS</a></li>
+                    <li><a href="#participants">PARTICIPANTS</a></li>
                     <li><a href="#venue">VENUE</a></li>
+                    <li><a href="#exhibitor-profile">EXHIBITORS</a></li>
                 </ul>
 
                 <!-- CTA (dipisah biar clean) -->
                 <a href="#enroll" class="nav-cta d-none d-lg-inline-block">
-                    ENROLL NOW
+                    REGISTER
                 </a>
 
                 <!-- MOBILE TOGGLE -->

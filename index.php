@@ -1,9 +1,20 @@
+<?php
+/* DATABASE CONNECTION Dummy*/
+$connData = mysqli_connect(
+    "localhost",
+    "root",      // database username
+    "",         // database password
+    "u1576094_cng"       // database name
+);
+?>
+
 <!DOCTYPE html>
 <html lang="en" class="has-custom-pointer">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ASKAI Premium Header</title>
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="icon" href="./assets/images/favIcon.png">
+<link rel="apple-touch-icon" href="./assets/images/favIcon.png">
+<title>AI-Xperience Summit</title>
 
 <!-- Bootstrap -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -15,7 +26,14 @@
 <!-- FontAwesome -->
 <!-- Particle.js -->
 <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-
+<!-- SWIPER JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- SWIPER CSS -->
+<link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<!-- SECTION PROGRAM -->
+<!-- SWIPER CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
 <style>
 html, body {
     height: 100%;
@@ -463,6 +481,110 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+});
+</script>
+<script>
+const swiper = new Swiper(".programSwiper", {
+    slidesPerView: 3,
+    spaceBetween: 24,
+    loop: true,
+
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+    },
+
+    navigation: {
+        nextEl: ".program-next",
+        prevEl: ".program-prev",
+    },
+
+    breakpoints: {
+        0: {
+            slidesPerView: 1,
+        },
+        768: {
+            slidesPerView: 2,
+        },
+        1200: {
+            slidesPerView: 3,
+        }
+    }
+});
+
+const speakerSwiper = new Swiper(".speakerSwiper", {
+    slidesPerView: 4,
+    spaceBetween: 24,
+    loop: true,
+    speed: 800,
+
+    navigation: {
+        nextEl: ".speaker-next",
+        prevEl: ".speaker-prev",
+    },
+
+    breakpoints: {
+        0: {
+            slidesPerView: 1.2,
+            spaceBetween: 16,
+        },
+
+        576: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+        },
+
+        992: {
+            slidesPerView: 3,
+            spaceBetween: 24,
+        },
+
+        1200: {
+            slidesPerView: 4,
+            spaceBetween: 24,
+        }
+    }
+});
+
+const participantSwiper = new Swiper(".participantSwiper", {
+
+    slidesPerView: 4,
+    spaceBetween: 24,
+    loop: true,
+    speed: 900,
+
+    navigation: {
+        nextEl: ".participant-next",
+        prevEl: ".participant-prev",
+    },
+
+    autoplay: {
+        delay: 3500,
+        disableOnInteraction: false,
+    },
+
+    breakpoints: {
+
+        0: {
+            slidesPerView: 1.2,
+            spaceBetween: 16,
+        },
+
+        576: {
+            slidesPerView: 2,
+            spaceBetween: 18,
+        },
+
+        992: {
+            slidesPerView: 3,
+            spaceBetween: 22,
+        },
+
+        1200: {
+            slidesPerView: 4,
+            spaceBetween: 24,
+        }
+    }
 });
 </script>
 </body>

@@ -1,58 +1,176 @@
-<footer class="bg-deep-navy text-light pt-5 pb-3">
-  <div class="container">
-    <div class="row gy-4">
+<footer class="bg-deep-navy text-light position-relative overflow-hidden pt-5">
+    <!-- TOP -->
+    <div class="container position-relative z-2">
+        <div class="row gy-5 pb-5">
+            <!-- BRAND -->
+            <div class="col-lg-4">
+                <div class="mb-4">
+                    <h5 class="text-white mb-3"
+                        style="
+                            font-family:var(--font-display);
+                            letter-spacing:.5px;
+                        ">
+                        AI Xperience Summit
+                    </h5>
+                    <p class="text-light-emphasis mb-0"
+                        style="
+                            line-height:1.9;
+                            font-size:var(--fs-094);
+                            max-width:420px;
+                        ">
+                        AI Xperience isn’t your typical exhibition. It’s an immersive journey into how artificial intelligence is shaping everyday life, industries, and future opportunities.
+                    </p>
+                </div>
 
-      <!-- Brand (lebih besar) -->
-      <div class="col-12 col-md-6 col-lg-5">
-        <h5 class="text-white fw-bold mb-3">ASSAI</h5>
-        <p class="text-secondary small mb-0" style="max-width: 360px;">
-          Abil Sudarman School of Artificial Intelligence. 
-          Building Indonesia's next generation of AI practitioners.
-        </p>
-      </div>
+                <!-- SOCIAL -->
+                <div class="d-flex gap-3 mt-4">
+                    <a href="#"
+                        class="footer-social">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#"
+                        class="footer-social">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="#"
+                        class="footer-social">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="#"
+                        class="footer-social">
+                        <i class="fa-regular fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
 
-      <!-- Programs -->
-      <div class="col-6 col-md-2 col-lg-2">
-        <h4 class="text-uppercase text-secondary mb-3">Programs</h4>
-        <ul class="list-unstyled small">
-          <li class="mb-2"><a href="#" class="text-decoration-none text-light">AI-Powered Data Analyst</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none text-light">AI Governance</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Edge AI</a></li>
-        </ul>
-      </div>
+            <!-- EVENTS -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <h6 class="footer-title">
+                    Events
+                </h6>
+                <ul class="footer-links list-unstyled">
+                    <li>
+                        <a href="#">
+                            AI Xperience Summit
+                        </a>
+                    </li>
 
-      <!-- School -->
-      <div class="col-6 col-md-2 col-lg-3">
-        <h4 class="text-uppercase text-secondary mb-3">School</h4>
-        <ul class="list-unstyled small">
-          <li class="mb-2"><a href="#" class="text-decoration-none text-light">About</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Approach</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Venue</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Careers</a></li>
-        </ul>
-      </div>
+                    <li>
+                        <a href="#">
+                            Indonesia Internet Expo
+                        </a>
+                    </li>
 
-      <!-- Connect -->
-      <div class="col-12 col-md-2 col-lg-2">
-        <h4 class="text-uppercase text-secondary mb-3">Connect</h4>
-        <ul class="list-unstyled small">
-          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Instagram</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none text-light">LinkedIn</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Email</a></li>
-        </ul>
-      </div>
+                    <li>
+                        <a href="#">
+                            Cybersecurity Expo
+                        </a>
+                    </li>
 
+                    <li>
+                        <a href="#">
+                            Robot Expo
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- EXPLORE -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <h6 class="footer-title">
+                    Explore
+                </h6>
+                <ul class="footer-links list-unstyled">
+                    <li>
+                        <a href="#speakers">
+                            Speakers
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#participants">
+                            Participants
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#venue">
+                            Venue
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#register">
+                            Registration
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="col-md-4 col-lg-4">
+                <h6 class="footer-title">
+                    Contact
+                </h6>
+                <div class="d-flex flex-column gap-3">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="footer-icon">
+                            <i class="fa-regular fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <div class="text-white fw-semibold mb-1">
+                                Venue
+                           </div>
+                            <small class="text-light-emphasis">
+                                Jakarta International Expo (JIEXPO), Kemayoran, Jakarta, Indonesia
+                            </small>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="footer-icon">
+                            <i class="fa-regular fa-envelope"></i>
+                        </div>
+                        <div>
+                            <div class="text-white fw-semibold mb-1">
+                               Email
+                           </div>
+                            <small class="text-light-emphasis">
+                                info@aixperience.id
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- DIVIDER -->
+        <div class="border-top border-secondary border-opacity-25 py-4">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+                <div class="text-light-emphasis small">
+                    © 2026 AI Xperience Summit Indonesia. All rights reserved.
+                </div>
+                <div class="text-light-emphasis small">
+                    Powered by Indonesia Technology & Innovation Ecosystem
+                </div>
+            </div>
+        </div>
     </div>
 
-    <!-- Divider -->
-    <hr class="border-secondary my-4">
-
-    <!-- Bottom -->
-    <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small text-secondary">
-      <span>© 2026 ASSAI</span>
-      <span>Jakarta, Indonesia</span>
+    <!-- GLOW -->
+    <div class="position-absolute top-0 end-0 rounded-circle"
+        style="
+            width:420px;
+            height:420px;
+            background:radial-gradient(
+                circle,
+                rgba(201,169,110,.12),
+                transparent 70%
+            );
+            filter:blur(20px);
+            z-index:1;
+        ">
     </div>
-
-  </div>
 </footer>
-
